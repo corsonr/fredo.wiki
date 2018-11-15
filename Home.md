@@ -25,3 +25,17 @@ function fredo_custom_site_logo() {
 	return get_bloginfo( 'name' );
 }
 ```
+
+### How to modify the logo column width
+
+You can use the following snippet to do so:
+
+```
+add_filter( 'fredo_nav_logo_column_width', 'fredo_custom_fredo_nav_logo_column_width' );
+
+function fredo_custom_fredo_nav_logo_column_width() {
+	return 50;
+}
+```
+
+Simply replace 50 by any of the available column width available in the `assets/_sass/_Grid.sass` file.
